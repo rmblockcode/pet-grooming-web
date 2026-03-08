@@ -1,36 +1,62 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Pet Grooming Web
 
-## Getting Started
+Next.js frontend for the Pet Grooming Marketplace MVP.
 
-First, run the development server:
+## Setup
+
+1. Install dependencies:
+
+```bash
+npm install
+```
+
+2. Copy env file:
+
+```bash
+cp .env.example .env.local
+```
+
+3. Run development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Run with Docker
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+From workspace root:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+docker compose up --build web api
+```
 
-## Learn More
+For live-reload development:
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+docker compose -f docker-compose.yml -f docker-compose.dev.yml up --build web api
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Current MVP scaffolding
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Landing page with role entry points.
+- Auth route skeleton (`/login`, `/register`).
+- Role dashboards:
+  - `/client/dashboard`
+  - `/groomer/dashboard`
+  - `/groomer/application`
+  - `/admin/dashboard`
+- Role dashboards now include internal view menus for scalable modules (dashboard, appointments, chats, etc.).
+- Shared API utility and RBAC helper.
+- Language switcher with English and Spanish translations.
+- Login/Register include direct navigation back to landing.
+- Client flow supports selecting multiple services per appointment with dynamic total and 30% deposit preview.
+- Groomer application supports per-service pricing.
+- Admin views include paginated groomer/customer/appointment/chat data.
 
-## Deploy on Vercel
+## Design and technical standards
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Source code, env vars, and technical docs remain in English.
+- End-user UI supports English and Spanish.
+- Locale defaults to browser language and can be changed manually.
+- Mobile-first responsive UI.
+- Groomers must be admin-approved before public availability.

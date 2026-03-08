@@ -1,0 +1,383 @@
+export const messages = {
+  en: {
+    common: {
+      language: "Language",
+      english: "English",
+      spanish: "Spanish",
+      signIn: "Sign in",
+      createAccount: "Create account",
+    },
+    home: {
+      promo: "Now onboarding groomers in Santo Domingo and Santiago",
+      navHow: "How it works",
+      navServices: "Services",
+      navForGroomers: "For groomers",
+      navLogin: "Login",
+      navMenu: "Menu",
+      navClose: "Close",
+      badge: "Trusted Groomers in RD",
+      title: "Book stress-free grooming for your pet",
+      subtitle:
+        "Find verified pet groomers near you, compare services, chat before booking, and confirm appointments in minutes.",
+      quickAccess: "Get Started",
+      ctaPrimary: "Find a groomer",
+      ctaSecondary: "Become a groomer",
+      highlights: [
+        "Profile verification and admin approval for every groomer",
+        "Book by service, date, city, pet type, and size",
+        "Built-in chat after appointment request",
+        "Simple status tracking from request to completion",
+      ],
+      stats: [
+        { value: "24h", label: "Average confirmation window" },
+        { value: "100%", label: "Verified groomer profiles" },
+        { value: "2 min", label: "Average booking flow" },
+      ],
+      howTitle: "How it works",
+      howSteps: [
+        {
+          title: "1. Search by area and service",
+          description: "Browse approved groomers in Santo Domingo and nearby cities with filters that match your pet.",
+        },
+        {
+          title: "2. Request your appointment",
+          description: "Send your preferred date and details. The groomer accepts, requests changes, or declines.",
+        },
+        {
+          title: "3. Chat, confirm, and review",
+          description: "Coordinate final details in chat, complete the service, and leave a transparent review.",
+        },
+      ],
+      serviceTitle: "Popular services",
+      services: [
+        {
+          title: "Bath and dry",
+          description: "Deep cleaning, coat-safe products, and gentle drying for comfort and hygiene.",
+          imageAlt: "Dog enjoying a bath",
+        },
+        {
+          title: "Trim and style",
+          description: "Breed-aware grooming with clear duration and pricing before you book.",
+          imageAlt: "Pet haircut and trim",
+        },
+        {
+          title: "Mobile grooming",
+          description: "At-home service when you prefer your pet to stay in a familiar environment.",
+          imageAlt: "Mobile grooming van",
+        },
+      ],
+      testimonialsTitle: "Loved by pet parents",
+      carouselPrev: "Previous",
+      carouselNext: "Next",
+      testimonials: [
+        {
+          quote:
+            "I booked in less than five minutes. The groomer arrived on time and my Shih Tzu looked amazing.",
+          author: "Laura M.",
+          meta: "Santo Domingo",
+        },
+        {
+          quote:
+            "The chat made everything easier. I confirmed details before paying and felt fully in control.",
+          author: "Carlos R.",
+          meta: "Piantini",
+        },
+        {
+          quote:
+            "I love that groomers are admin-approved. It gives real trust for first-time bookings.",
+          author: "Melissa T.",
+          meta: "Santiago",
+        },
+      ],
+      finalCtaTitle: "Ready for your pet's next grooming day?",
+      finalCtaSubtitle: "Create your account and request your first appointment today.",
+      finalCtaButton: "Start now",
+      clientTitle: "Client",
+      clientDescription: "Manage pets, discover groomers, and book services.",
+      clientAction: "Open client dashboard",
+      groomerTitle: "Groomer",
+      groomerDescription: "Submit application, publish services, and manage appointments.",
+      groomerAction: "Open groomer dashboard",
+      adminTitle: "Reporter/Admin",
+      adminDescription: "Review groomers and monitor business KPIs.",
+      adminAction: "Open admin dashboard",
+    },
+    login: {
+      title: "Sign in",
+      subtitle: "Welcome back. Access your dashboard and continue managing your bookings.",
+      helper: "Use your account to manage bookings, chat with groomers, and track appointment status.",
+      home: "Back to home",
+      email: "Email",
+      password: "Password",
+      action: "Sign in",
+      forgot: "Forgot password?",
+      create: "Create account",
+    },
+    register: {
+      title: "Create account",
+      subtitle: "Registration supports client and groomer roles. Groomers must pass admin validation.",
+      helper: "If you register as groomer, complete your application to be reviewed by an admin.",
+      home: "Back to home",
+      firstName: "First name",
+      middleName: "Middle name (optional)",
+      lastName: "First last name",
+      secondLastName: "Second last name (optional)",
+      profilePhoto: "Profile photo",
+      email: "Email",
+      password: "Password",
+      roleClient: "Client",
+      roleGroomer: "Groomer",
+      action: "Register",
+      signIn: "Already have an account? Sign in",
+    },
+    clientDashboard: {
+      title: "Client Dashboard",
+      subtitle: "Core workflow for pet owners.",
+      miniStats: [
+        { value: "3", label: "Active requests" },
+        { value: "1", label: "Upcoming appointment" },
+        { value: "4.8", label: "Average reviewed groomers" },
+      ],
+      items: [
+        "Search approved groomers by location and service",
+        "Create appointment requests and track status",
+        "Open chat after request creation",
+        "Leave a review once appointment is completed",
+      ],
+    },
+    groomerDashboard: {
+      title: "Groomer Dashboard",
+      subtitle: "Groomers must keep application status as approved to appear in search results.",
+      applicationStatus: "Application Status",
+      currentStatus: "Current status: submitted (example)",
+      action: "Open profile",
+      quickItems: [
+        "Pending requests: 2",
+        "Today schedule: 3 appointments",
+        "Average rating: 4.9",
+      ],
+    },
+    groomerApplication: {
+      title: "Groomer Application",
+      subtitle: "Complete all required fields before submitting to admin review.",
+      nationalId: "National ID",
+      city: "City",
+      baseAddress: "Base address",
+      yearsExperience: "Years of experience",
+      inHome: "In-home",
+      salon: "Salon",
+      both: "Both",
+      action: "Submit application",
+    },
+    adminDashboard: {
+      title: "Admin Dashboard",
+      subtitle: "Reporter role shares read-only KPI visibility.",
+      miniStats: [
+        { value: "128", label: "Total users" },
+        { value: "42", label: "Approved groomers" },
+        { value: "76", label: "Completed appointments" },
+      ],
+      items: [
+        "Review submitted groomer applications",
+        "Approve, reject, request changes, or suspend",
+        "Track appointment and payment KPI snapshots",
+        "Export read-only reports to CSV",
+      ],
+    },
+  },
+  es: {
+    common: {
+      language: "Idioma",
+      english: "Inglés",
+      spanish: "Español",
+      signIn: "Iniciar sesión",
+      createAccount: "Crear cuenta",
+    },
+    home: {
+      promo: "Estamos integrando groomers en Santo Domingo y Santiago",
+      navHow: "Cómo funciona",
+      navServices: "Servicios",
+      navForGroomers: "Para groomers",
+      navLogin: "Iniciar sesión",
+      navMenu: "Menú",
+      navClose: "Cerrar",
+      badge: "Groomers validados en RD",
+      title: "Agenda grooming sin estrés para tu mascota",
+      subtitle:
+        "Encuentra groomers verificados cerca de ti, compara servicios, conversa antes de reservar y confirma citas en minutos.",
+      quickAccess: "Comienza ahora",
+      ctaPrimary: "Buscar groomer",
+      ctaSecondary: "Postular como groomer",
+      highlights: [
+        "Verificación de perfil y aprobación de admin para cada groomer",
+        "Reserva por servicio, fecha, ciudad, tipo y tamaño de mascota",
+        "Chat interno habilitado tras la solicitud de cita",
+        "Seguimiento simple desde solicitud hasta cita completada",
+      ],
+      stats: [
+        { value: "24h", label: "Ventana promedio de confirmación" },
+        { value: "100%", label: "Perfiles de groomer verificados" },
+        { value: "2 min", label: "Flujo promedio de reserva" },
+      ],
+      howTitle: "Cómo funciona",
+      howSteps: [
+        {
+          title: "1. Busca por zona y servicio",
+          description:
+            "Explora groomers aprobados en Santo Domingo y ciudades cercanas con filtros para tu mascota.",
+        },
+        {
+          title: "2. Solicita tu cita",
+          description:
+            "Envía fecha preferida y detalles. El groomer acepta, solicita cambios o rechaza.",
+        },
+        {
+          title: "3. Chatea, confirma y reseña",
+          description:
+            "Coordina detalles en chat, completa el servicio y deja una reseña transparente.",
+        },
+      ],
+      serviceTitle: "Servicios populares",
+      services: [
+        {
+          title: "Baño y secado",
+          description:
+            "Limpieza profunda, productos seguros para el pelaje y secado suave para comodidad e higiene.",
+          imageAlt: "Perro disfrutando un baño",
+        },
+        {
+          title: "Corte y estilo",
+          description: "Grooming por raza con duración y precio claros antes de reservar.",
+          imageAlt: "Corte de pelo para mascota",
+        },
+        {
+          title: "Grooming a domicilio",
+          description: "Servicio en casa cuando prefieres que tu mascota se quede en su ambiente.",
+          imageAlt: "Unidad móvil de grooming",
+        },
+      ],
+      testimonialsTitle: "Recomendado por dueños de mascotas",
+      carouselPrev: "Anterior",
+      carouselNext: "Siguiente",
+      testimonials: [
+        {
+          quote:
+            "Reservé en menos de cinco minutos. La groomer llegó puntual y mi Shih Tzu quedó precioso.",
+          author: "Laura M.",
+          meta: "Santo Domingo",
+        },
+        {
+          quote:
+            "El chat hizo todo más simple. Confirmé detalles antes de pagar y me sentí en control.",
+          author: "Carlos R.",
+          meta: "Piantini",
+        },
+        {
+          quote:
+            "Me encanta que los groomers sean aprobados por admin. Da confianza para la primera reserva.",
+          author: "Melissa T.",
+          meta: "Santiago",
+        },
+      ],
+      finalCtaTitle: "¿Listo para el próximo grooming de tu mascota?",
+      finalCtaSubtitle: "Crea tu cuenta y solicita tu primera cita hoy.",
+      finalCtaButton: "Comenzar",
+      clientTitle: "Cliente",
+      clientDescription: "Gestiona mascotas, descubre groomers y agenda servicios.",
+      clientAction: "Abrir panel de cliente",
+      groomerTitle: "Groomer",
+      groomerDescription: "Envía postulación, publica servicios y gestiona citas.",
+      groomerAction: "Abrir panel de groomer",
+      adminTitle: "Reporteador/Admin",
+      adminDescription: "Revisa groomers y monitorea KPIs del negocio.",
+      adminAction: "Abrir panel de admin",
+    },
+    login: {
+      title: "Iniciar sesión",
+      subtitle: "Bienvenido de nuevo. Accede a tu panel y continúa gestionando tus reservas.",
+      helper:
+        "Usa tu cuenta para gestionar reservas, conversar con groomers y seguir el estado de tus citas.",
+      home: "Volver al inicio",
+      email: "Correo",
+      password: "Contraseña",
+      action: "Entrar",
+      forgot: "¿Olvidaste tu contraseña?",
+      create: "Crear cuenta",
+    },
+    register: {
+      title: "Crear cuenta",
+      subtitle:
+        "El registro soporta cliente y groomer. Los groomers deben pasar validación de admin.",
+      helper:
+        "Si te registras como groomer, completa la postulación para ser revisado por un administrador.",
+      home: "Volver al inicio",
+      firstName: "Primer nombre",
+      middleName: "Segundo nombre (opcional)",
+      lastName: "Primer apellido",
+      secondLastName: "Segundo apellido (opcional)",
+      profilePhoto: "Foto de perfil",
+      email: "Correo",
+      password: "Contraseña",
+      roleClient: "Cliente",
+      roleGroomer: "Groomer",
+      action: "Registrarse",
+      signIn: "¿Ya tienes cuenta? Inicia sesión",
+    },
+    clientDashboard: {
+      title: "Panel de Cliente",
+      subtitle: "Flujo principal para dueños de mascotas.",
+      miniStats: [
+        { value: "3", label: "Solicitudes activas" },
+        { value: "1", label: "Próxima cita" },
+        { value: "4.8", label: "Promedio de groomers reseñados" },
+      ],
+      items: [
+        "Buscar groomers aprobados por ubicación y servicio",
+        "Crear solicitudes de cita y seguir estado",
+        "Abrir chat después de crear la solicitud",
+        "Dejar reseña cuando la cita esté completada",
+      ],
+    },
+    groomerDashboard: {
+      title: "Panel de Groomer",
+      subtitle: "Los groomers deben mantener estado aprobado para aparecer en búsquedas.",
+      applicationStatus: "Estado de postulación",
+      currentStatus: "Estado actual: submitted (ejemplo)",
+      action: "Abrir perfil",
+      quickItems: [
+        "Solicitudes pendientes: 2",
+        "Agenda de hoy: 3 citas",
+        "Calificación promedio: 4.9",
+      ],
+    },
+    groomerApplication: {
+      title: "Postulación de Groomer",
+      subtitle: "Completa todos los campos requeridos antes de enviar a revisión de admin.",
+      nationalId: "Cédula/ID nacional",
+      city: "Ciudad",
+      baseAddress: "Dirección base",
+      yearsExperience: "Años de experiencia",
+      inHome: "A domicilio",
+      salon: "Salón",
+      both: "Ambos",
+      action: "Enviar postulación",
+    },
+    adminDashboard: {
+      title: "Panel de Admin",
+      subtitle: "El rol reporteador comparte visibilidad de KPIs en solo lectura.",
+      miniStats: [
+        { value: "128", label: "Usuarios totales" },
+        { value: "42", label: "Groomers aprobados" },
+        { value: "76", label: "Citas completadas" },
+      ],
+      items: [
+        "Revisar postulaciones de groomers",
+        "Aprobar, rechazar, pedir cambios o suspender",
+        "Monitorear KPIs de citas y pagos",
+        "Exportar reportes CSV en modo solo lectura",
+      ],
+    },
+  },
+} as const;
+
+export type Locale = keyof typeof messages;
